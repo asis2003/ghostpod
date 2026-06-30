@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GhostPod — Resource Leak Detector</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>GhostPod</h1>
+    <p class="subtitle">Predicting pod OOMKills before they happen</p>
+  </header>
+
+  <main>
+    <section id="pod-grid" class="pod-grid"></section>
+
+    <section class="alerts-panel">
+      <h2>Recent alerts</h2>
+      <ul id="alert-list"></ul>
+    </section>
+  </main>
+
+  <script src="/static/dashboard.js"></script>
+</body>
+</html>
